@@ -1,0 +1,14 @@
+/.backend-git-backup/
+
+# Backend secrets and local Python artifacts
+/backend/**/.env
+/backend/**/.env.*
+!/backend/**/.env.example
+/backend/**/.venv/
+/backend/**/venv/
+/backend/**/env/
+/backend/**/__pycache__/
+/backend/**/.pytest_cache/
+/backend/**/*.py[cod]
+/backend/**/*.egg-info/
+/backend/**/*.sqlite3

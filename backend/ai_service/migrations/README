@@ -1,0 +1,7 @@
+Apply the database schema from the `backend\ai_service` directory with:
+
+    .\env\Scripts\alembic.exe upgrade head
+
+This creates the tables represented by the application models. Set
+`DATABASE_URL` in the environment or in `backend\ai_service\.env` before
+running the command.
